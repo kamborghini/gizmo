@@ -4,7 +4,7 @@ numpy==2.4.6
 pandas==2.3.3
 openpyxl==3.1.5
 scipy==1.18.1
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 lightgbm==4.7.0          # macOS: brew install libomp
 catboost==1.2.10          # optional: drop it and pass --no-catboost
-torch==2.14.1             # optional: drop it and pass --no-nbeats
+torch==2.15.0             # optional: drop it and pass --no-nbeats
