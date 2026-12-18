@@ -3,7 +3,7 @@
 # RAILWAY_DOCKERFILE_PATH=forecast/Dockerfile) and a cron schedule such as
 # "0 3 * * *". It is separate from the app's own Dockerfile on purpose: the
 # app never carries these libraries.
-FROM python:3.14.8-slim-trixie@sha256:89fb7d3da20043c370643435258bdd7ab755d326d359001d02988ed15ae5219e
+FROM python:3.14.11-slim-trixie@sha256:03d49e06b761277805c529646a538515c22d7b1e2240fc62b704b0e027a2ae2e
 RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 # The per-variant model's libraries (scikit-learn, LightGBM, CatBoost) are NOT
