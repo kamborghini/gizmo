@@ -7,6 +7,6 @@
 # Kept out of the default image because it is the larger part of it and serves
 # a model this business does not use.
 -r requirements-service.in
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 lightgbm==4.7.0
 catboost==1.2.10
